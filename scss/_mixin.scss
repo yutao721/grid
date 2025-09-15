@@ -1,0 +1,6 @@
+
+@mixin bg($url:'https://picsum.photos/id/30/300') {
+  background-image: url($url);
+  background-size: cover;
+  background-repeat: no-repeat;
+}

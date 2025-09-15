@@ -1,0 +1,104 @@
+@import 'color';
+@import 'mixin';
+
+.box {
+  width: 100px;
+  height: 100px;
+  margin-top: 10px;
+  padding: 10px;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10px;
+  color: #000;
+
+  &-item {
+    margin-top: 10px;
+    color: #000;
+  }
+}
+
+.box-item1 {
+  background-color: $hight-color;
+  @include bg('https://picsum.photos/id/29/300');
+}
+
+@for $i from 1 to 3 {
+  .box-item#{$i} {
+    background-color: $hight-color;
+  }
+}
+
+@each $color in red,
+blue,
+green {
+  .box-item#{''+ $color} {
+    background-color: $color;
+  }
+}
+
+
+@each $animal in puma,
+sea-slug,
+egret,
+salamander {
+  .#{$animal}-icon {
+    background-image: url('/images/#{$animal}.png');
+  }
+}
+
+@each $animal,
+$color,
+$cursor in (puma, black, default),
+(sea-slug, blue, pointer),
+(egret, white, move) {
+  .#{$animal}-icon {
+    background-image: url('/images/#{$animal}.png');
+    border: 2px solid $color;
+    cursor: $cursor;
+  }
+}
+
+@each $header,
+$size in (h1: 2em, h2: 1.5em, h3: 1.2em) {
+  #{$header} {
+    font-size: $size;
+  }
+}
+
+$i: 0;
+
+@while $i<10 {
+  .grid-item#{$i} {
+    background-color: red;
+  }
+
+  $i: $i+1;
+}
+
+@for $i from 1 through 9 {
+  .grid-item#{$i} {
+    color: #fff !important;
+    background: rgba(random(255), random(255), random(255), 0.8) !important;
+    font-size: 2em;
+    text-align: center;
+    border: 1px solid #e5e4e9;
+  }
+}
+
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 50px);
+  justify-content: center;
+  gap: 10px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    box-sizing: border-box;
+  }
+}

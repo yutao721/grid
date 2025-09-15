@@ -1,0 +1,230 @@
+.box {
+  width: 100px;
+  height: 100px;
+  margin-top: 10px;
+  padding: 10px;
+  position: absolute;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-justify-content: center;
+     -moz-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-align-items: center;
+     -moz-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding-top: 10px;
+  color: #000;
+}
+.box-item {
+  margin-top: 10px;
+  color: #000;
+}
+
+.box-item1 {
+  background-color: #f90;
+  background-image: url("https://picsum.photos/id/29/300");
+  -o-background-size: cover;
+     background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.box-item1 {
+  background-color: #f90;
+}
+
+.box-item2 {
+  background-color: #f90;
+}
+
+.box-itemred {
+  background-color: red;
+}
+
+.box-itemblue {
+  background-color: blue;
+}
+
+.box-itemgreen {
+  background-color: green;
+}
+
+.puma-icon {
+  background-image: url("/images/puma.png");
+}
+
+.sea-slug-icon {
+  background-image: url("/images/sea-slug.png");
+}
+
+.egret-icon {
+  background-image: url("/images/egret.png");
+}
+
+.salamander-icon {
+  background-image: url("/images/salamander.png");
+}
+
+.puma-icon {
+  background-image: url("/images/puma.png");
+  border: 2px solid black;
+  cursor: default;
+}
+
+.sea-slug-icon {
+  background-image: url("/images/sea-slug.png");
+  border: 2px solid blue;
+  cursor: pointer;
+}
+
+.egret-icon {
+  background-image: url("/images/egret.png");
+  border: 2px solid white;
+  cursor: move;
+}
+
+h1 {
+  font-size: 2em;
+}
+
+h2 {
+  font-size: 1.5em;
+}
+
+h3 {
+  font-size: 1.2em;
+}
+
+.grid-item0 {
+  background-color: red;
+}
+
+.grid-item1 {
+  background-color: red;
+}
+
+.grid-item2 {
+  background-color: red;
+}
+
+.grid-item3 {
+  background-color: red;
+}
+
+.grid-item4 {
+  background-color: red;
+}
+
+.grid-item5 {
+  background-color: red;
+}
+
+.grid-item6 {
+  background-color: red;
+}
+
+.grid-item7 {
+  background-color: red;
+}
+
+.grid-item8 {
+  background-color: red;
+}
+
+.grid-item9 {
+  background-color: red;
+}
+
+.grid-item1 {
+  color: #fff !important;
+  background: rgba(233, 175, 75, 0.8) !important;
+  font-size: 2em;
+  text-align: center;
+  border: 1px solid #e5e4e9;
+}
+
+.grid-item2 {
+  color: #fff !important;
+  background: rgba(245, 143, 18, 0.8) !important;
+  font-size: 2em;
+  text-align: center;
+  border: 1px solid #e5e4e9;
+}
+
+.grid-item3 {
+  color: #fff !important;
+  background: rgba(110, 160, 229, 0.8) !important;
+  font-size: 2em;
+  text-align: center;
+  border: 1px solid #e5e4e9;
+}
+
+.grid-item4 {
+  color: #fff !important;
+  background: rgba(178, 202, 16, 0.8) !important;
+  font-size: 2em;
+  text-align: center;
+  border: 1px solid #e5e4e9;
+}
+
+.grid-item5 {
+  color: #fff !important;
+  background: rgba(104, 17, 228, 0.8) !important;
+  font-size: 2em;
+  text-align: center;
+  border: 1px solid #e5e4e9;
+}
+
+.grid-item6 {
+  color: #fff !important;
+  background: rgba(228, 187, 95, 0.8) !important;
+  font-size: 2em;
+  text-align: center;
+  border: 1px solid #e5e4e9;
+}
+
+.grid-item7 {
+  color: #fff !important;
+  background: rgba(78, 126, 96, 0.8) !important;
+  font-size: 2em;
+  text-align: center;
+  border: 1px solid #e5e4e9;
+}
+
+.grid-item8 {
+  color: #fff !important;
+  background: rgba(31, 225, 6, 0.8) !important;
+  font-size: 2em;
+  text-align: center;
+  border: 1px solid #e5e4e9;
+}
+
+.grid-item9 {
+  color: #fff !important;
+  background: rgba(108, 203, 19, 0.8) !important;
+  font-size: 2em;
+  text-align: center;
+  border: 1px solid #e5e4e9;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 50px);
+  -webkit-justify-content: center;
+     -moz-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 10px;
+}
+.grid-container img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -moz-box-sizing: border-box;
+       box-sizing: border-box;
+}
